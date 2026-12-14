@@ -1,4 +1,4 @@
-![Afterlight VR](thumbnail.png)
+![Afterlight VR](Thumbnail.png)
 
 # Afterlight VR – v1.0
 
