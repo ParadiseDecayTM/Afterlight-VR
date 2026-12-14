@@ -38,6 +38,8 @@ Experience the beautiful world of Afterlight – Piscine des Ormes in immersive 
 10. Open the VR-enabled experience using the link below.
 11. Click Enter VR.
 
+![Afterlight VR Installation Guide](Installation.png)
+
 ### [CLICK HERE TO PLAY AFTERLIGHT IN VR](https://afterlight-piscine-des-ormes.openai.chatgpt.site/?qa)
 
 ## 🎮 VR Controls
