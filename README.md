@@ -1,3 +1,5 @@
+![Afterlight VR](thumbnail.png)
+
 # Afterlight VR – v1.0
 
 **I made a Chrome extension that turns a browser game into VR!**
